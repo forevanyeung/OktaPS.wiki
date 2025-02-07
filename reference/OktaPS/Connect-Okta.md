@@ -16,25 +16,21 @@ Connect-Okta [[-Config] <string>] [<CommonParameters>]
 ### APIAuth
 
 ```
-Connect-Okta -OrgUrl <string> -API <string> [-Save] [<CommonParameters>]
+Connect-Okta -OrgUrl <string> -API <string> [-Save] [-SavePath <string>] [<CommonParameters>]
 ```
 
 ### CredentialAuth
 
 ```
-Connect-Okta -OrgUrl <string> -Credential <pscredential> [-Save] [<CommonParameters>]
+Connect-Okta -OrgUrl <string> -Credential <pscredential> [-Save] [-SavePath <string>]
+ [<CommonParameters>]
 ```
 
-### APIAuthSave
+### AuthorizationCodeAuth
 
 ```
-Connect-Okta [-Save] [-SavePath <string>] [<CommonParameters>]
-```
-
-### CredentialAuthSave
-
-```
-Connect-Okta [-Save] [-SavePath <string>] [<CommonParameters>]
+Connect-Okta -OrgUrl <string> -ClientId <string> -Scopes <string[]> [-Port <int>] [-Save]
+ [-SavePath <string>] [<CommonParameters>]
 ```
 
 ## ALIASES
@@ -66,6 +62,28 @@ ParameterValue: []
 Aliases: []
 ParameterSets:
 - Name: APIAuth
+  Position: Named
+  IsRequired: true
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
+### -ClientId
+
+{{ Fill ClientId Description }}
+
+```yaml
+Type: System.String
+DefaultValue: ''
+SupportsWildcards: false
+ParameterValue: []
+Aliases: []
+ParameterSets:
+- Name: AuthorizationCodeAuth
   Position: Named
   IsRequired: true
   ValueFromPipeline: false
@@ -144,6 +162,34 @@ ParameterSets:
   ValueFromPipeline: false
   ValueFromPipelineByPropertyName: false
   ValueFromRemainingArguments: false
+- Name: AuthorizationCodeAuth
+  Position: Named
+  IsRequired: true
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
+### -Port
+
+{{ Fill Port Description }}
+
+```yaml
+Type: System.Int32
+DefaultValue: ''
+SupportsWildcards: false
+ParameterValue: []
+Aliases: []
+ParameterSets:
+- Name: AuthorizationCodeAuth
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
 DontShow: false
 AcceptedValues: []
 HelpMessage: ''
@@ -160,25 +206,19 @@ SupportsWildcards: false
 ParameterValue: []
 Aliases: []
 ParameterSets:
-- Name: APIAuthSave
-  Position: Named
-  IsRequired: false
-  ValueFromPipeline: false
-  ValueFromPipelineByPropertyName: false
-  ValueFromRemainingArguments: false
 - Name: APIAuth
   Position: Named
   IsRequired: false
   ValueFromPipeline: false
   ValueFromPipelineByPropertyName: false
   ValueFromRemainingArguments: false
-- Name: CredentialAuthSave
+- Name: CredentialAuth
   Position: Named
   IsRequired: false
   ValueFromPipeline: false
   ValueFromPipelineByPropertyName: false
   ValueFromRemainingArguments: false
-- Name: CredentialAuth
+- Name: AuthorizationCodeAuth
   Position: Named
   IsRequired: false
   ValueFromPipeline: false
@@ -200,15 +240,43 @@ SupportsWildcards: false
 ParameterValue: []
 Aliases: []
 ParameterSets:
-- Name: APIAuthSave
+- Name: APIAuth
   Position: Named
   IsRequired: false
   ValueFromPipeline: false
   ValueFromPipelineByPropertyName: false
   ValueFromRemainingArguments: false
-- Name: CredentialAuthSave
+- Name: CredentialAuth
   Position: Named
   IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+- Name: AuthorizationCodeAuth
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
+### -Scopes
+
+{{ Fill Scopes Description }}
+
+```yaml
+Type: System.String[]
+DefaultValue: ''
+SupportsWildcards: false
+ParameterValue: []
+Aliases: []
+ParameterSets:
+- Name: AuthorizationCodeAuth
+  Position: Named
+  IsRequired: true
   ValueFromPipeline: false
   ValueFromPipelineByPropertyName: false
   ValueFromRemainingArguments: false
