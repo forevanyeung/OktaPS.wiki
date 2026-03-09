@@ -58,7 +58,6 @@ Filter Expression that filters the results
 Type: System.String
 DefaultValue: ''
 SupportsWildcards: false
-ParameterValue: []
 Aliases: []
 ParameterSets:
 - Name: ByFilter
@@ -80,7 +79,6 @@ Filters the log events results by one or more exact keywords
 Type: System.String
 DefaultValue: ''
 SupportsWildcards: false
-ParameterValue: []
 Aliases: []
 ParameterSets:
 - Name: ByFilter
@@ -102,7 +100,6 @@ Sets the number of results that are returned in the response
 Type: System.Int32
 DefaultValue: 1000
 SupportsWildcards: false
-ParameterValue: []
 Aliases: []
 ParameterSets:
 - Name: ByUser
@@ -130,7 +127,6 @@ Get logs for a specific user, cannot be combined with the Filter parameter
 Type: System.Object
 DefaultValue: ''
 SupportsWildcards: false
-ParameterValue: []
 Aliases: []
 ParameterSets:
 - Name: ByUser
@@ -152,7 +148,6 @@ Filters the lower time bound of the log events published property for bounded qu
 Type: System.DateTime
 DefaultValue: (Get-Date).AddMinutes(-15)
 SupportsWildcards: false
-ParameterValue: []
 Aliases: []
 ParameterSets:
 - Name: ByUser
@@ -180,7 +175,6 @@ The order of the returned events that are sorted by published
 Type: System.String
 DefaultValue: ASCENDING
 SupportsWildcards: false
-ParameterValue: []
 Aliases: []
 ParameterSets:
 - Name: ByUser
@@ -208,7 +202,6 @@ Filters the upper time bound of the log events published property for bounded qu
 Type: System.DateTime
 DefaultValue: (Get-Date)
 SupportsWildcards: false
-ParameterValue: []
 Aliases: []
 ParameterSets:
 - Name: ByUser

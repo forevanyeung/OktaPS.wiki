@@ -38,7 +38,6 @@ This cmdlet has the following aliases,
 Type: OktaGroup
 DefaultValue: ''
 SupportsWildcards: false
-ParameterValue: []
 Aliases: []
 ParameterSets:
 - Name: (All)

@@ -38,7 +38,6 @@ This cmdlet has the following aliases,
 Type: OktaUser[]
 DefaultValue: ''
 SupportsWildcards: false
-ParameterValue: []
 Aliases: []
 ParameterSets:
 - Name: ByIdentity
@@ -62,6 +61,10 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 ## INPUTS
 
 ### OktaUser
+
+{{ Fill in the Description }}
+
+### OktaUser[]
 
 {{ Fill in the Description }}
 

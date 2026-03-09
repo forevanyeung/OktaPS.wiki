@@ -38,7 +38,6 @@ This cmdlet has the following aliases,
 Type: System.String
 DefaultValue: ''
 SupportsWildcards: false
-ParameterValue: []
 Aliases: []
 ParameterSets:
 - Name: (All)
@@ -60,7 +59,6 @@ HelpMessage: ''
 Type: System.String[]
 DefaultValue: ''
 SupportsWildcards: false
-ParameterValue: []
 Aliases: []
 ParameterSets:
 - Name: (All)

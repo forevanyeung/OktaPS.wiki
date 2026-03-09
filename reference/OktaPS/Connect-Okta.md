@@ -22,7 +22,7 @@ Connect-Okta -OrgUrl <string> -API <string> [-Save] [-SavePath <string>] [<Commo
 ### CredentialAuth
 
 ```
-Connect-Okta -OrgUrl <string> -Credential <pscredential> [-Save] [-SavePath <string>]
+Connect-Okta -OrgUrl <string> [-Credential <pscredential>] [-Save] [-SavePath <string>]
  [<CommonParameters>]
 ```
 
@@ -58,7 +58,6 @@ This cmdlet has the following aliases,
 Type: System.String
 DefaultValue: ''
 SupportsWildcards: false
-ParameterValue: []
 Aliases: []
 ParameterSets:
 - Name: APIAuth
@@ -80,7 +79,6 @@ HelpMessage: ''
 Type: System.String
 DefaultValue: ''
 SupportsWildcards: false
-ParameterValue: []
 Aliases: []
 ParameterSets:
 - Name: AuthorizationCodeAuth
@@ -102,7 +100,6 @@ HelpMessage: ''
 Type: System.String
 DefaultValue: ''
 SupportsWildcards: false
-ParameterValue: []
 Aliases: []
 ParameterSets:
 - Name: SavedConfig
@@ -124,12 +121,11 @@ HelpMessage: ''
 Type: System.Management.Automation.PSCredential
 DefaultValue: ''
 SupportsWildcards: false
-ParameterValue: []
 Aliases: []
 ParameterSets:
 - Name: CredentialAuth
   Position: Named
-  IsRequired: true
+  IsRequired: false
   ValueFromPipeline: false
   ValueFromPipelineByPropertyName: false
   ValueFromRemainingArguments: false
@@ -146,7 +142,6 @@ HelpMessage: ''
 Type: System.String
 DefaultValue: ''
 SupportsWildcards: false
-ParameterValue: []
 Aliases:
 - OktaDomain
 ParameterSets:
@@ -181,7 +176,6 @@ HelpMessage: ''
 Type: System.Int32
 DefaultValue: ''
 SupportsWildcards: false
-ParameterValue: []
 Aliases: []
 ParameterSets:
 - Name: AuthorizationCodeAuth
@@ -203,7 +197,6 @@ HelpMessage: ''
 Type: System.Management.Automation.SwitchParameter
 DefaultValue: ''
 SupportsWildcards: false
-ParameterValue: []
 Aliases: []
 ParameterSets:
 - Name: APIAuth
@@ -237,7 +230,6 @@ HelpMessage: ''
 Type: System.String
 DefaultValue: ''
 SupportsWildcards: false
-ParameterValue: []
 Aliases: []
 ParameterSets:
 - Name: APIAuth
@@ -271,7 +263,6 @@ HelpMessage: ''
 Type: System.String[]
 DefaultValue: ''
 SupportsWildcards: false
-ParameterValue: []
 Aliases: []
 ParameterSets:
 - Name: AuthorizationCodeAuth

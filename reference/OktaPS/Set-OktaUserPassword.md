@@ -45,7 +45,6 @@ This cmdlet has the following aliases,
 Type: System.Management.Automation.SwitchParameter
 DefaultValue: ''
 SupportsWildcards: false
-ParameterValue: []
 Aliases: []
 ParameterSets:
 - Name: PasswordReset
@@ -67,7 +66,6 @@ HelpMessage: ''
 Type: OktaUser
 DefaultValue: ''
 SupportsWildcards: false
-ParameterValue: []
 Aliases: []
 ParameterSets:
 - Name: PasswordReset
@@ -95,7 +93,6 @@ HelpMessage: ''
 Type: System.Security.SecureString
 DefaultValue: ''
 SupportsWildcards: false
-ParameterValue: []
 Aliases: []
 ParameterSets:
 - Name: PasswordChange
@@ -117,7 +114,6 @@ HelpMessage: ''
 Type: System.Security.SecureString
 DefaultValue: ''
 SupportsWildcards: false
-ParameterValue: []
 Aliases: []
 ParameterSets:
 - Name: PasswordChange
@@ -139,7 +135,6 @@ HelpMessage: ''
 Type: System.Management.Automation.SwitchParameter
 DefaultValue: ''
 SupportsWildcards: false
-ParameterValue: []
 Aliases: []
 ParameterSets:
 - Name: PasswordReset

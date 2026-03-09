@@ -62,7 +62,6 @@ Okta API filter criteria. https://developer.okta.com/docs/reference/api/users/#l
 Type: System.String
 DefaultValue: ''
 SupportsWildcards: false
-ParameterValue: []
 Aliases: []
 ParameterSets:
 - Name: ListUserFilter
@@ -84,7 +83,6 @@ Okta API search criteria. https://developer.okta.com/docs/reference/api/users/#f
 Type: System.String
 DefaultValue: ''
 SupportsWildcards: false
-ParameterValue: []
 Aliases: []
 ParameterSets:
 - Name: ListUserFind
@@ -106,7 +104,6 @@ Okta user ID, login, or short-login
 Type: System.String[]
 DefaultValue: ''
 SupportsWildcards: false
-ParameterValue: []
 Aliases: []
 ParameterSets:
 - Name: GetUser
@@ -128,7 +125,6 @@ HelpMessage: ''
 Type: System.Management.Automation.SwitchParameter
 DefaultValue: ''
 SupportsWildcards: false
-ParameterValue: []
 Aliases: []
 ParameterSets:
 - Name: AllUsers
@@ -150,7 +146,6 @@ HelpMessage: ''
 Type: System.Int32
 DefaultValue: ''
 SupportsWildcards: false
-ParameterValue: []
 Aliases: []
 ParameterSets:
 - Name: ListUserSearch
@@ -184,7 +179,6 @@ HelpMessage: ''
 Type: System.String
 DefaultValue: ''
 SupportsWildcards: false
-ParameterValue: []
 Aliases: []
 ParameterSets:
 - Name: ListUserSearch
@@ -218,7 +212,6 @@ Okta API search criteria. https://developer.okta.com/docs/reference/api/users/#l
 Type: System.String
 DefaultValue: ''
 SupportsWildcards: false
-ParameterValue: []
 Aliases: []
 ParameterSets:
 - Name: ListUserSearch
